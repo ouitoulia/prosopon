@@ -16,5 +16,7 @@ content:
     weight: 0
     region: content
 hidden:
+  created: true
   field_codice_fiscale: true
   langcode: true
+  search_api_excerpt: true
